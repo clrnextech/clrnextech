@@ -19,9 +19,9 @@ To empower businesses through technology, innovation and reliable software solut
 
 ## 🌐 Connect With Us
 
-- GitHub: https://github.com/CLR-NexTech
+- GitHub: https://github.com/clrnextech)
 - Website: Coming Soon
-- LinkedIn: www.linkedin.com/in/rajgitanjali
+- LinkedIn: https://www.linkedin.com/in/rajgitanjali
 
 ---
 
